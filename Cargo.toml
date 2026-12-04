@@ -3,7 +3,7 @@ name = "xmip-core-message-hl7-er7"
 version.workspace = true
 edition.workspace = true
 license.workspace = true
-repository = "https://github.com/IlleNilsson/xmip-core-message-hl7-er7"
+repository = "https://github.com/xmip-io/xmip-core-message-hl7-er7"
 description = "HL7 v2 ER7 shape: segments as parts named by their tag, MSH-9 as the announced type; the one reader of the MSH, which the HL7 v2 contract reads a message's head by. A xmip-core-message technology."
 publish.workspace = true
 
